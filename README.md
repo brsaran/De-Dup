@@ -1,6 +1,5 @@
 # De-Dup
-A Fuzzy Token Sort Ratio-Based Method for Handling Naming and Address Diversity in Deduplication
-
+Improving Record Deduplication in Population-Based Cancer Registries in India Using a Rule-Based, Multivariable Fuzzy Matching Framework
 ---
 
 ## ⚙️ Requirements
